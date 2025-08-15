@@ -1,0 +1,46 @@
+/* --- ESTILOS GLOBAIS ESSENCIAIS --- */
+html, body, #root { 
+  height: 100%; 
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: 'Roboto', 'Arial', 'Helvetica Neue', sans-serif; 
+}
+.main-content{
+  height: 100%; 
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* --- CONTÊINER PRINCIPAL DO LAYOUT --- */
+.site-wrapper {
+  display: flex; 
+  flex-direction: column; 
+  min-height: 100vh; 
+}
+
+.main-content {
+  flex: 1; 
+}
+
+a {
+  font-weight: bold;
+}
+
+.logo_div {
+    height: 120px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center; 
+}
+
+.logo_prizoca{
+  max-width: 120px;
+  padding: 0.5em;
+}
+
+
+
+
